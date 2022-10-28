@@ -19,3 +19,7 @@
 # Coding standards
 * Keep using WLEDSR in comments so our changes can be found back
 * Update date in wled.h
+* update version in package.json (and package-lock.json?): v0.14.0.1.1 = vACRelease.ACDev.MModDev:
+   - if AC releases a new version ACDev and MModDev will be 0 e.g. v0.14.1.0.0
+   - if we merge AC in mdev ACDev build number will increase and MModBuild will be 0 e.g. v0.14.0.2.0
+   - if we make a new commit MModDev will increase e.g. v0.14.1.2
