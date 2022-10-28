@@ -3,7 +3,7 @@ _history of features added to the mdev branch_
 Our latest work can be found here: [mdev](https://github.com/MoonModules/WLED/tree/mdev) and is based upon the latest version of 0.14. You can compile it yourself using PlatformIO.ini entry esp32mdevmax (will be max_esp32_4MB) or get a build from [Serg74](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/experimental/Firmware/AudioReactive) (daily) or [Wladi](https://wled-install.github.io) (periodically). 
 
 # October 28, 2022
-Upload hardware specific configs based on generated filenames (=> WLED install is aware of underlying hardware)
+Bin Aware Builds: Upload hardware specific configs based on generated filenames (=> WLED install is aware of underlying hardware)
 
 <img width="527" alt="image" src="https://user-images.githubusercontent.com/1737159/198344592-52c1f346-f356-4b72-be0e-e011b492d627.png">
 
@@ -25,7 +25,7 @@ plus
 
 =>
 
-<img width="403" alt="image" src="https://user-images.githubusercontent.com/1737159/198350194-8006089f-7994-42d6-9a85-6e3ce3b80fc4.png">
+<img width="430" alt="image" src="https://user-images.githubusercontent.com/91013628/198610540-1dd2aa79-f38f-48b6-88a0-1682ab9ec335.png">
 
 (WLED install is aware of the filename of it's bin, WLED_0.14.0.1.1-mmod_wemos_shield_esp32_16MB.bin in this example)
 
