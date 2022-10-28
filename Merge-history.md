@@ -1,0 +1,192 @@
+_history of features added to the mdev branch_
+
+Our latest work can be found here: [mdev](https://github.com/MoonModules/WLED/tree/mdev) and is based upon the latest version of 0.14. You can compile it yourself using PlatformIO.ini entry esp32mdevmax (will be max_esp32_4MB) or get a build from [Serg74](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/experimental/Firmware/AudioReactive) (daily) or [Wladi](https://wled-install.github.io) (periodically). 
+
+# October 28, 2022
+Upload hardware specific configs based on generated filenames (=> WLED install is aware of underlying hardware)
+
+<img width="527" alt="image" src="https://user-images.githubusercontent.com/1737159/198344592-52c1f346-f356-4b72-be0e-e011b492d627.png">
+
+plus
+
+<img width="658" alt="image" src="https://user-images.githubusercontent.com/1737159/198344835-47250f63-ae04-44f4-ba8b-fa6956457abc.png">
+
+(esp32mdev -> min_esp32_4MB. esp32mdevmax -> max_esp32_4MB / max_esp32_16MB)
+
+plus
+
+<img width="292" alt="image" src="https://user-images.githubusercontent.com/1737159/198345344-7240a524-cbba-49fb-825d-e227bfbd5075.png">
+
+(0.14.0. sequence of upstream commit . sequence of mm commit (need to be updated together with build date)
+
+=>
+
+<img width="409" alt="image" src="https://user-images.githubusercontent.com/1737159/198345150-6dc0ec52-6bcb-4871-ab45-b0c99ef7f768.png">
+
+=>
+
+<img width="403" alt="image" src="https://user-images.githubusercontent.com/1737159/198350194-8006089f-7994-42d6-9a85-6e3ce3b80fc4.png">
+
+(WLED install is aware of the filename of it's bin, WLED_0.14.0.1.1-mmod_wemos_shield_esp32_16MB.bin in this example)
+
+plus
+
+<img width="316" alt="image" src="https://user-images.githubusercontent.com/1737159/198345958-369b6634-b105-4968-8196-7c6aba2cdd6d.png">
+
+(Serg and Wladi repo's should use the same names)
+
+# October 25, 2022
+Manual OTA Update is showing the latest MoonModules/WLED release and clicking on the version icon jumps to the [release pages on Github](https://github.com/MoonModules/WLED/releases), links to Serg74 and Wladi builds are also shown on the release page, so Manual OTA Update will guide you to the version you need!
+
+<img width="398" alt="image" src="https://user-images.githubusercontent.com/91013628/197806516-90f49798-66b7-4989-ae11-590446c19a4a.png">
+
+# October 21, 2022
+Add Circles and Block as 1D expansion and show virtualStrip effects with ⋮⋮
+
+<img width="642" alt="Screenshot 2022-10-21 at 12 08 29" src="https://user-images.githubusercontent.com/91013628/197171416-266b1727-27cc-497c-b1f6-6953538d9dfc.png">
+
+Tetris effect with block expansion:
+
+<img width="437" alt="image" src="https://user-images.githubusercontent.com/91013628/197814095-829ebffa-0e56-40af-a2fb-6d58c772a559.mov">
+
+# October 20, 2022
+Thanks to '_renumbered effect ID's back to WLED SR 0.13 numbering_': Add compatibility for SR/0.13 presets. This allows HB effects to be run on 0.14, however this shows that there are some shortcomings in 0.14: e.g. lissajoux not working as at should and segment overlays not working (e.g. Akemi from Hell): WIP!
+
+(To see them fully working: load them into WLEDSR 0.13!)
+
+<img width="437" alt="image" src="https://user-images.githubusercontent.com/91013628/196901131-a10f580c-2637-4c82-8054-abb5b8de4458.mov">
+
+To upload HR effects put effects / presets.json in <your wled ip>/edit
+
+To start creating your own multiple segment effects put base / presets.json in <your wled ip>/edit
+
+Presets.json files are [here](https://github.com/MoonModules/WLED-Effects/tree/master/Presets/HB_PresetPack210808_32x32_16seg)
+
+# October 16, 2022
+**Important update: renumbered effect ID's back to WLED SR 0.13 numbering** so WLED (SR) 0.13 is compatible with MoonModules 0.14 for presets and sync between devices 
+
+<img width="437" alt="image" src="https://user-images.githubusercontent.com/91013628/196028158-c7ab7e2f-8a1c-4c5d-a253-19b11bfe1b6e.png">
+
+# October 13, 2022
+Showing extra hardware info on Info tab
+
+<img width="462" alt="image" src="https://user-images.githubusercontent.com/91013628/196035364-3c38bfc5-f366-4d41-8a3b-56dc8858019d.png">
+
+
+# October 1, 2022
+Refactored JSON Mapping: smaller memory footprint so larger mappings can be used, e.g. Snake32:
+
+<img width="405" alt="image" src="https://user-images.githubusercontent.com/91013628/193404268-fb1cccf2-56af-4045-b654-be84d5ef3c8c.mov">
+
+Files are here: [JSONMappings](https://github.com/MoonModules/WLED-Effects/tree/master/JSONMappings)
+
+# September 27, 2022
+Added to games usermod:
+## 3D to 2D mapping
+Adding Frame3D class which takes a 3D coordinate and maps this to 2D matrix (using addEffect(), setPixelColor(floats) and drawLine() added in 0.14 version)
+
+<img width="405" alt="image" src="https://user-images.githubusercontent.com/1737159/192524364-4e870d79-4caa-41ad-ac39-288d71543916.png">    =    <img width="248" alt="image" src="https://user-images.githubusercontent.com/1737159/192523682-3d8cd32d-c589-4fe2-b27e-aecb1d5fbbb0.png">
+## 3D + Gyro
+Refactoring USERMOD_MPU6050_IMU (so that it works!) using latest ElectronicCats/mpu6050 library
+Embedding this usermod in games usermod and use yaw pitch and roll in Frame3D class
+
+<img width="248" alt="image" src="https://user-images.githubusercontent.com/1737159/192523682-3d8cd32d-c589-4fe2-b27e-aecb1d5fbbb0.png">    +    <img width="248" alt="image" src="https://user-images.githubusercontent.com/1737159/192525144-8d8590bf-449f-4336-975e-fced3ea34830.png">    =     <img width="248" alt="image" src="https://user-images.githubusercontent.com/1737159/192526130-64ba2903-4481-42af-a297-4f18b78ed460.mov">
+
+# September 16, 2022
+## Adding pong
+In games usermod
+
+<img width="248" alt="image" src="https://user-images.githubusercontent.com/1737159/192528357-3cda343c-de1c-4820-adb6-fb71fdfdd1f2.mov">
+
+
+
+# September 8, 2022
+## updates from audio-reactive
+### merged to upstream
+* volume & frequency "dynamics limiter" - slower decay of sound volume in effects. Also has an effect on GEQ, as it turns on smoothing for frequency bands. 
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/91616163/189164956-9f5cf51c-d725-4691-94d3-8ab60d8e384c.png">
+
+* GEQ frequency scaling: None (as in SR WLED), Linear, Square Root (new default), Logarithmic. 
+<img width="450" alt="image" src="https://user-images.githubusercontent.com/91616163/189165448-61d4c080-2501-42fc-b975-da87bc2adfe9.png">
+
+### work in progress
+* New option "MIC profile" - default (same table as in SR WLED), line-in (strictly "pink noise"), IMNP441 (optimized), ICS-43434 (optimized). 
+This option causes the use of different "pink noise tables" when adjusting the frequency spectrum to human "hearing sensitivity". Pink noise calibration is very common when using hardware Equalizers. A good testcase is this [Pink Noise Video](https://www.youtube.com/watch?v=noapz4XPR6g).
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/91616163/189166244-482f4530-7d18-42af-ac4f-27bd0bfe5f95.png">
+
+* (minor) Showing the "GEQ input gain" in percent, next to the slider value. 
+![image](https://user-images.githubusercontent.com/91616163/189167784-ea972e67-cac0-4b7c-85de-fc024291ddb0.png)
+
+* user-settable "Trebble Amplification" for GEQ effects. Will be placed into the Info Page, directly under "GEQ input gain".
+
+
+# September 6
+## FrameWork-V4
+
+**Lessons Learnt**: When upgrading WLED devices to software using the IDF 4.4.x framework, it seems that a flash erase is needed. Without this, we observed crashes whenever files were written.
+
+Suspected cause: Lorol LittleFS (from standards framework) is not compatible with the built-in littleFS from IDF v4.4 / arduino-esp32 v2.0.4. Could be that the partition table is the problem, so a chip erase is needed to clean the table.
+
+A new merge to mdev has been done: new environment `esp32mdev_V4` so that normal compiles are not getting the new framework automatically.
+
+
+## updates from audioreactive-prototype
+* Will merge into upstream
+
+## Json Mapping
+From excel/vba <img width="181" alt="image" src="https://user-images.githubusercontent.com/1737159/188688306-b5a5e7d8-3172-43b8-9f53-778ff9a2df3b.png"> via /edit and <img width="98" alt="image" src="https://user-images.githubusercontent.com/1737159/188688993-34c73f35-b642-4120-b31d-c87ea58ea10e.png">
+ to matrix <img width="160" alt="image" src="https://user-images.githubusercontent.com/1737159/188688601-73a9e7f8-34d9-463f-9ec3-1cacaea13d6b.png">
+
+Files are here: [JSONMappings](https://github.com/MoonModules/WLED-Effects/tree/master/JSONMappings)
+
+# September 2
+## updates from audioreactive-prototype
+Merged into upstream
+## Expand1D effects
+* Virtual strips in 1D effects
+
+Strip bar has been merged to upstream, strip Arc and strip Corner (as opposed to pixel Arc and Corner, see upstream) is "waiting" in upstream branch. To be added to MoonModules.
+
+<img width="429" alt="image" src="https://user-images.githubusercontent.com/1737159/192609697-15cc43f8-157e-4a0e-8ea7-32e755bf79ef.mov">
+
+## Usermod level up
+
+each usermod <img width="166" alt="image" src="https://user-images.githubusercontent.com/1737159/188707291-c9d55626-6b01-4d28-9d61-0f9adb7eb8d3.png"> got its own settings page <img width="186" alt="image" src="https://user-images.githubusercontent.com/1737159/188712805-bb6bdff5-e762-4031-94ae-46d6e961436a.png">
+
+
+# September 1
+
+# August 31
+## Custom Effects
+
+<img width="296" alt="image" src="https://user-images.githubusercontent.com/1737159/188725863-3c133079-f6a5-4885-82d8-d603f3c95f3e.png"> + 
+<img width="210" alt="image" src="https://user-images.githubusercontent.com/1737159/188725973-0d3ad535-bb9f-459c-848d-8b11f80bd3cc.png"> = 
+<img width="216" alt="image" src="https://user-images.githubusercontent.com/1737159/188726087-98f600b3-5f95-432a-854d-f1ff51426ec0.png">
+
+* drawArc using x2+y2=r2 instead of sin/cos
+
+## Weather usermod
+
+<img width="181" alt="image" src="https://user-images.githubusercontent.com/1737159/189068765-e80c8a0e-3e83-44a6-ae1f-4242ee6514da.png"> + 
+<img width="234" alt="image" src="https://user-images.githubusercontent.com/1737159/189068898-eb424d9e-b929-4cd9-9e01-2fbc93847e2d.png"> = <img width="216" alt="image" src="https://user-images.githubusercontent.com/1737159/188919809-1dc14eda-90f9-43fc-a7fa-58957dd810c5.png">
+
+# August 29
+## updates from audioreactive-prototype
+
+<img width="245" alt="image" src="https://user-images.githubusercontent.com/1737159/188707602-bbf02069-a09d-4c37-884e-785f500958c4.png"><br>
+<img width="334" alt="image" src="https://user-images.githubusercontent.com/1737159/188814448-7e74dacc-3bd3-4348-b280-a2cce294b3ff.png">
+
+# Merged into upstream
+* Sound simulations
+* Expand 1D into 2D
+* Virtual strips in 1D effects
+* liveview / peek 2D
+* AR: reduce variables 
+* AR: Sound info in info panel
+* Replace leds[] by sPC/gPC
+* Slower fade-out in GEQ and a few other audioreactive effects.
+* Audio reactive stuff:
+* * upgrade to latest ArduinoFFT, using 'float' instead of 'double'. Up to 8 times faster!
+* * configurable sound dynamics limiter, to make audioreactive effects flow with the  music, and prevent "sudden flashes at onsets". A kind of 'flicker fixer'.
+* * improvements for UDP sound sync
+* * new frequency scaling options 'square root' and 'logarithmic' - GEQ shows more action in higher frequencies.
