@@ -1,0 +1,1 @@
+Moved to [https://github.com/MoonModules/WLED-Projects/wiki/Hardware](https://github.com/MoonModules/WLED-Projects/wiki/Hardware)
