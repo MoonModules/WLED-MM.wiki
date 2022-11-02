@@ -5,23 +5,23 @@ Our latest work can be found here: [mdev](https://github.com/MoonModules/WLED/tr
 # October 28, 2022
 Bin Aware Builds: Upload hardware specific configs based on generated filenames (=> WLED install is aware of underlying hardware)
 
-<img width="527" alt="image" src="https://user-images.githubusercontent.com/1737159/198344592-52c1f346-f356-4b72-be0e-e011b492d627.png">
+<img width="334" alt="image" src="https://user-images.githubusercontent.com/1737159/199474001-0fc84cab-e34f-4236-8d37-1b7cee34e2ce.png">
 
 plus
 
-<img width="658" alt="image" src="https://user-images.githubusercontent.com/1737159/198344835-47250f63-ae04-44f4-ba8b-fa6956457abc.png">
+<img width="657" alt="image" src="https://user-images.githubusercontent.com/1737159/199474203-b9802184-532e-40b6-949e-8aa8f2b0d529.png">
 
 (esp32mdev -> esp32_4MB_min. esp32mdevmax -> esp32_4MB_max / esp32_16MB_max)
 
 plus
 
-<img width="292" alt="image" src="https://user-images.githubusercontent.com/1737159/198345344-7240a524-cbba-49fb-825d-e227bfbd5075.png">
+<img width="264" alt="image" src="https://user-images.githubusercontent.com/1737159/199474365-780d9404-d28a-4290-bb61-047c50d67b3c.png">
 
 (0.14.0. sequence of upstream commit . sequence of mm commit (need to be updated together with build date)
 
 =>
 
-<img width="409" alt="image" src="https://user-images.githubusercontent.com/1737159/198345150-6dc0ec52-6bcb-4871-ab45-b0c99ef7f768.png">
+<img width="435" alt="image" src="https://user-images.githubusercontent.com/1737159/199473486-4622e348-86dc-4b6c-81b6-483b1aa24ab9.png">
 
 =>
 
@@ -31,7 +31,7 @@ plus
 
 plus
 
-<img width="316" alt="image" src="https://user-images.githubusercontent.com/1737159/198345958-369b6634-b105-4968-8196-7c6aba2cdd6d.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/1737159/199473706-e6621f84-9aae-4183-9c38-659fe041d5e0.png">
 
 (Serg and Wladi repo's should use the same names)
 
