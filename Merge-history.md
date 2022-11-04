@@ -4,6 +4,7 @@ Our latest work can be found here: [mdev](https://github.com/MoonModules/WLED/tr
 
 # October 28, 2022
 Bin Aware Builds: Upload hardware specific configs based on generated filenames (=> WLED install is aware of underlying hardware)
+Ultimate goal of bin awareness is that WLED itself says: hey! I found a new update for you, do you want to install?)
 
 <img width="334" alt="image" src="https://user-images.githubusercontent.com/1737159/199474001-0fc84cab-e34f-4236-8d37-1b7cee34e2ce.png">
 
