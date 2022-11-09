@@ -17,19 +17,19 @@ plus
 
 plus
 
-<img width="264" alt="image" src="https://user-images.githubusercontent.com/1737159/199474365-780d9404-d28a-4290-bb61-047c50d67b3c.png">
+<img width="234" alt="image" src="https://user-images.githubusercontent.com/91013628/200820664-90f75ba9-523c-485e-bea3-5abd9713c33b.png">
 
 (0.14.0. sequence of upstream commit . sequence of mm commit (need to be updated together with build date)
 
 =>
 
-<img width="435" alt="image" src="https://user-images.githubusercontent.com/1737159/199473486-4622e348-86dc-4b6c-81b6-483b1aa24ab9.png">
+<img width="422" alt="image" src="https://user-images.githubusercontent.com/91013628/200820550-abe14707-1f10-4c25-b20a-aa4a3770bfab.png">
 
 =>
 
-<img width="430" alt="image" src="https://user-images.githubusercontent.com/91013628/198610540-1dd2aa79-f38f-48b6-88a0-1682ab9ec335.png">
+<img width="430" alt="image" src="https://user-images.githubusercontent.com/91013628/200820950-6d7be54f-c5fd-4b6a-97c0-6829c3201a13.png">
 
-(WLED install is aware of the filename of it's bin, WLED_0.14.0.1.1-mmod_wemos_shield_esp32_16MB.bin in this example)
+(WLED install is aware of the filename of it's bin, WLEDMM_0.14.0.2.1_esp32_16MB.bin in this example)
 
 plus
 
