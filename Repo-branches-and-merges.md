@@ -17,7 +17,7 @@
 * Merge with care: add a commit that will create a conflict. Merge (with conflicts). Resolve conflicts. Unstage all files so you see the differences. Undo changes you do not want in (most often conflicts but can be others too) and stage files. Do that with each file one-by-one. Commit. Undo if you doubt else push to remote.
 
 # Coding standards
-* Keep using WLEDSR in comments so our changes can be found back
+* Use WLEDMM in comments so our changes can be found back
 * Update date in wled.h
 * update version in package.json (and package-lock.json?): v0.14.0.1.1 = vACRelease.ACDev.MModDev:
    - if AC releases a new version ACDev and MModDev will be 0 e.g. v0.14.1.0.0
