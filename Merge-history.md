@@ -33,7 +33,7 @@ plus
 
 plus
 
-<img width="400" alt="image" src="https://user-images.githubusercontent.com/1737159/199473706-e6621f84-9aae-4183-9c38-659fe041d5e0.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/91013628/200821356-36e51551-b055-493e-a3e4-8b332cad3eb2.png">
 
 (Serg and Wladi repo's should use the same names)
 
