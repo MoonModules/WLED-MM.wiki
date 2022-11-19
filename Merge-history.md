@@ -2,6 +2,16 @@ _history of features added to the mdev branch_
 
 Our latest work can be found here: [mdev](https://github.com/MoonModules/WLED/tree/mdev) and is based upon the latest version of 0.14. You can compile it yourself using PlatformIO.ini entry esp32_4MB_max or get a build from [Serg74](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/experimental/Firmware/AudioReactive) (daily) or [Wladi](https://wled-install.github.io) (periodically). 
 
+
+# November 18, 2022
+Extended mic settings in platformIO
+
+<img width="692" alt="image" src="https://user-images.githubusercontent.com/1737159/202859001-665f245c-df4e-4c83-83d5-99d79cdc5801.png">
+
+allowing to create mic specific environments:
+
+<img width="261" alt="image" src="https://user-images.githubusercontent.com/1737159/202859113-bb4139a2-ba0a-48ab-bf7a-2d9aa033d3aa.png">
+
 # October 28, 2022
 Bin Aware Builds: Upload hardware specific configs based on generated filenames (=> WLED install is aware of underlying hardware).
 
