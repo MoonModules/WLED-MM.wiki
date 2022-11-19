@@ -2,6 +2,13 @@ _history of features added to the mdev branch_
 
 Our latest work can be found here: [mdev](https://github.com/MoonModules/WLED/tree/mdev) and is based upon the latest version of 0.14. You can compile it yourself using PlatformIO.ini entry esp32_4MB_max or get a build from [Serg74](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/experimental/Firmware/AudioReactive) (daily) or [Wladi](https://wled-install.github.io) (periodically). 
 
+# November 19, 2022
+
+Audioreactive palettes by NetMindz
+
+<img width="296" alt="image" src="https://user-images.githubusercontent.com/1737159/202859807-b33ad565-ddf1-450e-9f0b-27d54b5dd0d8.png">
+
+
 
 # November 18, 2022
 Extended mic settings in platformIO
