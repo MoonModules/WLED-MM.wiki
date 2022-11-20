@@ -75,9 +75,11 @@ Tetris effect with block expansion:
 <img width="437" alt="image" src="https://user-images.githubusercontent.com/91013628/197814095-829ebffa-0e56-40af-a2fb-6d58c772a559.mov">
 
 # October 20, 2022
-Thanks to '_renumbered effect ID's back to WLED SR 0.13 numbering_': Add compatibility for SR/0.13 presets. This allows HB effects to be run on 0.14, however this shows that there are some shortcomings in 0.14: e.g. lissajoux not working as at should and segment overlays not working (e.g. Akemi from Hell): November update: Lissajoux (and others) fixed, segment overlays working now. Check this in Led Preferences:
+Thanks to '_renumbered effect ID's back to WLED SR 0.13 numbering_': Add compatibility for SR/0.13 presets. This allows HB effects to be run on 0.14, however this shows that there are some shortcomings in 0.14: e.g. lissajoux not working as at should and segment overlays not working (e.g. Akemi from Hell): November update: Lissajoux, Akemi from Hell (and others) fixed, segment overlays working now. Check this in Led Preferences:
 
 <img width="452" alt="image" src="https://user-images.githubusercontent.com/1737159/202910638-2c40e2dc-1277-4bf0-ad5b-9a6e97121649.png">
+
+[Akemi from Hell](https://streamable.com/lze6gl)
 
 (To see them fully working: load them into WLEDSR 0.13!)
 
