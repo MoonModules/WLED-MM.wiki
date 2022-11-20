@@ -14,7 +14,7 @@ Audioreactive palettes by NetMindz
 
 <img width="296" alt="image" src="https://user-images.githubusercontent.com/1737159/202859807-b33ad565-ddf1-450e-9f0b-27d54b5dd0d8.png">
 
-
+<img width="296" alt="image" src="https://user-images.githubusercontent.com/1737159/202907087-6b25d88f-f43f-4d6d-9c39-21a7e9f4a5db.mov">
 
 # November 18, 2022
 Extended mic settings in platformIO
