@@ -4,7 +4,9 @@ Our latest work can be found here: [mdev](https://github.com/MoonModules/WLED/tr
 
 # November 20, 2022
 
-Grouping and pre-post texts in usermod settings (to make it more readab
+Grouping and pre-post texts in usermod settings (to make it more readable)
+
+<img width="160" alt="image" src="https://user-images.githubusercontent.com/1737159/202903227-1a48c5fd-f5ab-4382-811d-2a20906797ac.png">
 
 # November 19, 2022
 
