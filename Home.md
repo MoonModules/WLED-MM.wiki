@@ -2,7 +2,7 @@
 
 What AMG is for Mercedes is MoonModules/WLED for WLED: While WLED is an excellent running machine, we do chip tuning ;-): Sometimes we want more than is possible in a WLED release or we want to showcase features which might fit in WLED in the future.
 
-MoonModules/WLED is a fork from blaz/WLED which contains latest merge of v0.14 of WLED with additional features (see [Merge-history](https://github.com/MoonModules/WLED/wiki/Merge-history)). v0.13 of WLED is on AC/WLED. When AC/WLED will update to v0.14, MoonModules/WLED will fork from AC/WLED.
+MoonModules/WLED is a fork from Aircoookie/WLED which contains latest merge of v0.14 of WLED with additional features (see [Merge-history](https://github.com/MoonModules/WLED/wiki/Merge-history)).
 
 This fork is created by members of the Atuline/WLED team to make development against v0.14 possible while still preserving Atuline/WLED v0.13 as a stable and supported version. The Atuline/WLED fork is also called WLED SR (Sound Reactive).
 
