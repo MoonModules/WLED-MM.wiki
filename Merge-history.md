@@ -6,7 +6,7 @@ Our latest work can be found here: [mdev](https://github.com/MoonModules/WLED/tr
 
 Custom Effect improvements:
 - Simplified [presets.json](https://github.com/MoonModules/WLED-Effects/tree/master/CustomEffects/wled) (can be downloaded directly into WLED MM in Custom Effect editor screen)
-- some bug fixes to let them run on 2D
+- some bug fixes to let Custom Effects run better on 2D
 
 And combining Custom Effects with [1D expansions](https://github.com/MoonModules/WLED/wiki/Merge-history/_edit#october-21-2022) gives great results and makes Custom Effects very well performing on large 2D matrices!!!
 
