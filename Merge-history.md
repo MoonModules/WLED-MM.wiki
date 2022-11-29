@@ -12,7 +12,7 @@ And combining Custom Effects with [1D expansions](https://github.com/MoonModules
 
 This is color_fade_pulse (by @atuline) with Circles expansion:
 
-https://user-images.githubusercontent.com/1737159/204559669-1cc77250-363a-4b3d-9c3c-002901ffcee7.mov
+<img width="160" alt="image" src="https://user-images.githubusercontent.com/1737159/204559669-1cc77250-363a-4b3d-9c3c-002901ffcee7.mov">
 
 # November 20, 2022
 
