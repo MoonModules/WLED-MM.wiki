@@ -2,6 +2,18 @@ _history of features added to the mdev branch_
 
 Our latest work can be found here: [mdev](https://github.com/MoonModules/WLED/tree/mdev) and is based upon the latest version of 0.14. You can compile it yourself using PlatformIO.ini entry esp32_4MB_max or get a build from [Serg74](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/experimental/Firmware/AudioReactive) (daily) or [Wladi](https://wled-install.github.io) (periodically). 
 
+# November 29, 2022
+
+Custom Effect improvements:
+- Simplified [presets.json](https://github.com/MoonModules/WLED-Effects/tree/master/CustomEffects/wled) (can be downloaded directly into WLED MM in Custom Effect editor screen)
+- some bug fixes to let them run on 2D
+
+And combining Custom Effects with [1D expansions](https://github.com/MoonModules/WLED/wiki/Merge-history/_edit#october-21-2022) gives great results and makes Custom Effects very well performing on large 2D matrices!!!
+
+This is color_fade_pulse (by @atuline) with Circles expansion:
+
+https://user-images.githubusercontent.com/1737159/204559669-1cc77250-363a-4b3d-9c3c-002901ffcee7.mov
+
 # November 20, 2022
 
 Grouping and pre-post texts in usermod settings (to make it more readable)
