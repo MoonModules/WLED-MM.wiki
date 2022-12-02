@@ -1,3 +1,7 @@
+This page has moved to https://moonmodules.github.io/WLED-Docs/ and https://moonmodules.github.io/WLED-Docs/moonmodules/fork-comparison/
+
+Do not edit below!!
+
 ## Welcome to the MoonModules/WLED wiki!
 
 What AMG is for Mercedes is MoonModules/WLED for WLED: While WLED is an excellent running machine, we do chip tuning ;-): Sometimes we want more than is possible in a WLED release or we want to showcase features which might fit in WLED in the future.
